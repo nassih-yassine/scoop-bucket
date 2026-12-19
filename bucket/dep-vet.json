@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "description": "Check a dependency's risk before it enters your lockfile: CVEs, typosquats, install scripts, provenance.",
   "homepage": "https://github.com/nassih-yassine/Dep-Vet",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.9.0/dep-vet-x86_64-pc-windows-msvc.zip",
-      "hash": "ddbb44c5978274fc9ce9fe08c9295947588a767a24bc38935e81b7eb46f89cff"
+      "url": "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.10.0/dep-vet-x86_64-pc-windows-msvc.zip",
+      "hash": "0aaf1dce056ccdda33f513ce3b300a3caa763d9f1bc3981cabe135db155f22cf"
     }
   },
   "bin": "dep-vet.exe",
